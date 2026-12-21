@@ -1,6 +1,10 @@
-# MATLAB Vehicle License Plate Recognition
+# MATLAB License Plate Recognition
 
 An academic computer vision prototype that localizes a license plate in a still image, segments individual characters and recognizes letters and numbers using correlation-based template matching.
+
+**Repository:** `vision-license-plate-recognition-matlab`  
+**Technology:** MATLAB, Image Processing Toolbox, App Designer, template correlation  
+**Visibility:** Public  
 
 ## Overview
 
@@ -29,6 +33,8 @@ The current pipeline selects a candidate using the largest connected edge region
 The exact minimum MATLAB release has not been established.
 
 ## Usage
+
+Use the GitHub **Code** menu to copy the current clone URL, clone the repository, and open its root folder. Follow the environment and project-specific instructions below.
 
 Open MATLAB and set the current folder to the repository root. To run the recognition function on one of the included sample images:
 
@@ -66,3 +72,13 @@ This project is intended for learning and experimentation. Use appropriately aut
 ## Tóm tắt tiếng Việt
 
 Dự án học tập nhận dạng biển số xe từ ảnh bằng MATLAB: chuyển ảnh xám, phát hiện cạnh Prewitt, xác định vùng biển số, tách ký tự và so khớp với mẫu tham chiếu. Có GUI App Designer và ảnh thử có sẵn; chưa có bộ benchmark đánh giá độ chính xác trên dữ liệu thực tế.
+
+## Verification checklist
+
+Try the checked-in sample images first; compare predicted plate string with expected text and inspect cropped plate/character visualization. Document failed detection and segmentation rather than assuming OCR accuracy.
+
+These are recommended verification steps, not a claim that this README update executed builds, tests or device integration. Record the environment, inputs and observed results before relying on the project.
+
+## License and attribution
+
+No root-level license file was found during this review. Do not assume permission to redistribute; retain original credits and check licenses in nested projects, external libraries and assets.
