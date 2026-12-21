@@ -1,0 +1,7 @@
+# MATLAB editor/autosave and local build output
+*.asv
+*.m~
+slprj/
+codegen/
+.DS_Store
+Thumbs.db
